@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>171086021869-ojueumitq0m48hvuvbtmklquu35s9u8r.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.171086021869-ojueumitq0m48hvuvbtmklquu35s9u8r</string>
+	<key>API_KEY</key>
+	<string>AIzaSyByO1mU8YWlYcOLZ3Rv8fezBOzhOAwyP08</string>
+	<key>GCM_SENDER_ID</key>
+	<string>171086021869</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>Jose.Prive</string>
+	<key>PROJECT_ID</key>
+	<string>jose-fdb42</string>
+	<key>STORAGE_BUCKET</key>
+	<string>jose-fdb42.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:171086021869:ios:fce24a5663c952491af8e4</string>
+	<key>DATABASE_URL</key>
+	<string>https://jose-fdb42-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
